@@ -22,7 +22,7 @@ SNS 콘텐츠 기획 · 데이터 분석 · AI 에이전트
 [![과정 보기](https://img.shields.io/badge/%EA%B3%BC%EC%A0%95%20%EB%B3%B4%EA%B8%B0-3182F6?style=for-the-badge)](https://github.com/da6uoar/heylo)
 [![시연 영상](https://img.shields.io/badge/%EC%8B%9C%EC%97%B0%20%EC%98%81%EC%83%81-3182F6?style=for-the-badge)](https://da6uoar.github.io/heylo/demo.mp4)
 
-<sub>웹판에서 만들기·캡컷으로 보내기처럼 Claude Code가 필요한 버튼은 "클로드 코드가 연결되어야 사용할 수 있습니다." 안내가 떠요.</sub>
+<sub>웹판에서 만들기·피그마로 복사·캡컷으로 보내기처럼 Claude Code가 필요한 버튼은 "클로드 코드가 연결되어야 사용할 수 있습니다." 안내가 떠요.</sub>
 
 ![Claude](https://img.shields.io/badge/Claude-4B5563?style=flat-square&labelColor=1E2230&logo=claude&logoColor=white)
 ![Aside](https://img.shields.io/badge/Aside-4B5563?style=flat-square&labelColor=1E2230)
