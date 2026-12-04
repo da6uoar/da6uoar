@@ -40,7 +40,8 @@ SNS 콘텐츠 기획 · 데이터 분석 · AI 에이전트
 |---|---|---|---|
 | sns-company | 회사 이름을 넣으면 공식 인스타 최근 1년 게시물로 분석 페이지와 틀을 새로 만들어요 | 다른 회사·지점에 같은 분석을 돌릴 때 | [SKILL.md](https://github.com/da6uoar/heylo/blob/main/.claude/skills/sns-company/SKILL.md) |
 | sns-make | 시리즈를 고르고 주제 한 줄을 넣으면 조사·제목 3개·장면 구성·대사·게시글 문구와 피그마·캡컷 시안을 만들어요 | 매주 새 콘텐츠를 만들 때 | [SKILL.md](https://github.com/da6uoar/heylo/blob/main/.claude/skills/sns-make/SKILL.md) |
-| sns-series-match | 원본 캡처를 재고 → 그려 보고 → 겹쳐 보고 → 고치기를 화면마다 반복해 시리즈 디자인을 원본과 맞춰요 | 시안이 원본 디자인과 다를 때 | [SKILL.md](https://github.com/da6uoar/heylo/blob/main/.claude/skills/sns-series-match/SKILL.md) |
+| sns-series-match | 피그마·캡컷 시안의 디자인을 고쳐 달라고 거듭 요청한 내용(글꼴·자간은 눈대중 말고 재기, 말풍선 모서리, 회전, 손그림 장식, 글자 길이에 맞춰 칸 늘리기)을 규칙으로 정리해 다음부터 같은 실수를 하지 않게 만든 스킬이에요 | 시안이 원본 디자인과 다를 때 | [SKILL.md](https://github.com/da6uoar/heylo/blob/main/.claude/skills/sns-series-match/SKILL.md) |
+| capcut-draft | 캡컷 프로젝트가 안 열렸던 일과 원인을 적어 두고, 코드로 캡컷 초안을 만들 때 지킬 것과 점검 순서를 정리한 스킬이에요 | 캡컷 초안을 만들거나 안 열릴 때 | [SKILL.md](https://github.com/da6uoar/heylo/blob/main/.claude/skills/capcut-draft/SKILL.md) |
 | 클릭심리_30.md | 행동경제학 심리 30가지마다 속마음·제목 공식·예시를 붙인 제목 규칙이에요 | 눈길 끄는 제목을 쓸 때 | [보기](https://github.com/da6uoar/heylo/blob/main/tools/rules/%ED%81%B4%EB%A6%AD%EC%8B%AC%EB%A6%AC_30.md) |
 | 구성_대사.md | 장면마다 훅·약속·전개·보상·행동 자리를 정하고 대사를 쓰는 규칙이에요 | 릴스·카드뉴스 장면을 짤 때 | [보기](https://github.com/da6uoar/heylo/blob/main/tools/rules/%EA%B5%AC%EC%84%B1_%EB%8C%80%EC%82%AC.md) |
 | 피그마 플러그인 | 시리즈 디자인을 편집 가능한 피그마 레이어로 만들어요 | 시안을 피그마에서 고칠 때 | [보기](https://github.com/da6uoar/heylo/blob/main/figma-plugin) |
